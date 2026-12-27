@@ -1,0 +1,81 @@
+== before/before: 8693 files, only in the second folder: []
+QS/regtest-rtbse-linearized/h2_hf_linrtbse_tda_rpa.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_hf_linrtbse_tda_rpa.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_alpha.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_alpha.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_kernels_off.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1007
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_kernels_off.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks_screened.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks_screened.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_auto_dt.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_auto_dt.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_carrier.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_carrier.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_gauss.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1002
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_gauss.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_shift.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_shift.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_kernels_off.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_kernels_off.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1007
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1009
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1008
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks_screened.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks_screened.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_rpa_gw.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_rpa_gw.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_enforce_dt.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_enforce_dt.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_shift_enforce_dt.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_shift_enforce_dt.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1007
+QS/regtest-rtbse-linearized/h2o_linrtbse_tda.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 458
+QS/regtest-rtbse-linearized/h2o_linrtbse_tda.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 459
+h5diff QS/regtest-trexio-2/Ne-TREXIO.h5
+h5diff QS/regtest-trexio-2/Ne_atom.h5
+h5diff QS/regtest-trexio/diamond_sym_full-TREXIO.h5
+h5diff QS/regtest-trexio/h2o-TREXIO.h5
+{'identical': 8130, 'same': 543, 'different': 16, 'hdf5': 4, 'missing': 0}
+== before/after: 8693 files, only in the second folder: []
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_abba_rirs_alpha0.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_abba_rirs_alpha0.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_abba_rirs_ks.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_abba_rirs_ks.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_tda_rirs_tdhf.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized-rirs/h2_linrtbse_tda_rirs_tdhf.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_hf_linrtbse_tda_rpa.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_hf_linrtbse_tda_rpa.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_abba.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1007
+QS/regtest-rtbse-linearized/h2_linrtbse_abba.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1008
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_kernels_off.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1007
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_kernels_off.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks_screened.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_abba_ks_screened.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_tda.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1010
+QS/regtest-rtbse-linearized/h2_linrtbse_tda.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1012
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_auto_dt.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_auto_dt.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_carrier.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_carrier.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_custom.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_custom.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_gauss.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1002
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_field_gauss.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1004
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks_screened.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_ks_screened.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1003
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_rpa_gw.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_rpa_gw.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1002
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_enforce_dt.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1005
+QS/regtest-rtbse-linearized/h2_linrtbse_tda_static_pol_enforce_dt.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 1006
+QS/regtest-rtbse-linearized/h2o_linrtbse_abba.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 459
+QS/regtest-rtbse-linearized/h2o_linrtbse_abba.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 458
+QS/regtest-rtbse-linearized/h2o_linrtbse_tda.inp.out | -Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 458
+QS/regtest-rtbse-linearized/h2o_linrtbse_tda.inp.out | +Number of i and j atoms in M_λνP(τ), N_νλQ(τ): 459
+h5diff QS/regtest-trexio-2/Ne-TREXIO.h5
+h5diff QS/regtest-trexio-2/Ne_atom.h5
+h5diff QS/regtest-trexio/diamond-TREXIO.h5
+h5diff QS/regtest-trexio/diamond_sym_full-TREXIO.h5
+h5diff QS/regtest-trexio/h2o-TREXIO.h5
+{'identical': 8129, 'same': 541, 'different': 18, 'hdf5': 5, 'missing': 0}
