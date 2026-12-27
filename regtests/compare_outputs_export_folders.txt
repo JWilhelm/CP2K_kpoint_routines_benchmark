@@ -1,0 +1,8 @@
+== before/before: 7691 files, only in the second folder: []
+{'identical': 7691, 'same': 0, 'different': 0, 'hdf5': 0, 'missing': 0}
+== before/after: 7691 files, only in the second folder: []
+h5diff QS/regtest-trexio/diamond-TREXIO.h5
+h5diff QS/regtest-trexio/diamond_sym_full-TREXIO.h5
+h5diff QS/regtest-trexio/h2o-TREXIO.h5
+{'identical': 7577, 'same': 111, 'different': 0, 'hdf5': 3, 'missing': 0}
+h5diff finds no difference in the three TREXIO files.
