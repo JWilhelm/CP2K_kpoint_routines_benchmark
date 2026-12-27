@@ -1,0 +1,1080 @@
+*************************** Testing started ****************************
+
+----------------------------- Settings ---------------------------------
+MPI ranks:      1
+OpenMP threads: 1
+GPU devices:    0
+Workers:        14
+Timeout [s]:    150
+Work base dir:  /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15
+MPI exec:       mpiexec -n {N} --bind-to none
+Smoke test:     False
+Valgrind:       False
+Keepalive:      False
+Flag slow:      False
+Debug:          False
+Binary dir:     /scratch/...
+CP2K data dir:  /scratch/...
+VERSION:        psmp
+Flags:          omp,libint,fftw3,libxc,libxc_gpu,parallel,scalapack,spglib,openblas,trexio,libwignernj
+------------------------------------------------------------------------
+Copying test files ... done
+Skipping QMMM/QS/regtest-mpi because its requirements are not satisfied.
+Skipping QS/regtest-libgint because its requirements are not satisfied.
+Skipping MIMIC/regtest-qmmm because its requirements are not satisfied.
+Skipping TMC/regtest_ana_on_the_fly because its requirements are not satisfied.
+Skipping QS/regtest-cusolver because its requirements are not satisfied.
+Skipping QS/regtest-dlaf because its requirements are not satisfied.
+Skipping QS/regtest-dlaf-2 because its requirements are not satisfied.
+Skipping QS/regtest-openpmd because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cuda because its requirements are not satisfied.
+Skipping QS/regtest-pexsi because its requirements are not satisfied.
+Skipping Fist/regtest-deepmd because its requirements are not satisfied.
+Skipping Fist/regtest-quip because its requirements are not satisfied.
+Skipping QS/regtest-skala-cuda because its requirements are not satisfied.
+Skipping QS/regtest-ec because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m3 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m4 because its requirements are not satisfied.
+Skipping QS/regtest-gpw-1 because its requirements are not satisfied.
+Skipping SIRIUS/regtest-1 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-base because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m2 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-gth because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0 because its requirements are not satisfied.
+Skipping QS/regtest-libxc because its requirements are not satisfied.
+Skipping QMMM/QS/regtest-cdft because its requirements are not satisfied.
+Skipping QS/regtest-gapw because its requirements are not satisfied.
+Skipping QS/regtest-gw-kpoints because its requirements are not satisfied.
+Skipping QS/regtest-dft-d4-auto-ref because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-grad because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-coords because its requirements are not satisfied.
+Skipping QS/regtest-dft-vdw-corr-4 because its requirements are not satisfied.
+Skipping QS/regtest-mp2-grad-1 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mol because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ecp because its requirements are not satisfied.
+Skipping QS/regtest-mp2-block because its requirements are not satisfied.
+Skipping QS/regtest-cdft-3 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-periodic because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-lib-ref because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mech because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-s-ref because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cdft because its requirements are not satisfied.
+Skipping DFTB/regtest-scc-1-4 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-5 because its requirements are not satisfied.
+Skipping xTB/regtest-3-spglib because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-3 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-lib-ref because its requirements are not satisfied.
+Skipping QS/regtest-smeagol-2 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-2 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ae-kp because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-s-ref because its requirements are not satisfied.
+Skipping TMC/regtest because its requirements are not satisfied.
+Skipping QS/regtest-elpa because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-4 because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-skala because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-ipea1 because its requirements are not satisfied.
+Skipping QS/regtest-elpa-qr because its requirements are not satisfied.
+Skipping QS/regtest-rpa-sigma because its requirements are not satisfied.
+Skipping QS/regtest-pao-5 because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api because its requirements are not satisfied.
+Skipping LIBTEST/libvori because its requirements are not satisfied.
+Skipping LIBTEST/libbqb because its requirements are not satisfied.
+Skipping QS/regtest-cdft-hirshfeld-2 because its requirements are not satisfied.
+Skipping QS/regtest-as-ensemble because its requirements are not satisfied.
+Skipping xTB/regtest-stda because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-d because its requirements are not satisfied.
+Skipping QS/regtest-as-fci because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-gth because its requirements are not satisfied.
+Skipping QS/regtest-as-qcschema because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gradients because its requirements are not satisfied.
+Skipping TMC/regtest_ana_post_proc because its requirements are not satisfied.
+Skipping Fist/regtest-ace because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-ecp because its requirements are not satisfied.
+Skipping QS/regtest-as-3 because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api-debug because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-base because its requirements are not satisfied.
+Skipping QS/regtest-rtbse-gxac because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-model because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gpw-nlcc because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-gauxc-pbe because its requirements are not satisfied.
+Skipping Fist/regtest-nequip because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-skala because its requirements are not satisfied.
+Skipping Fist/regtest-allegro because its requirements are not satisfied.
+Skipping QMMM/xTB/regtest-tblite because its requirements are not satisfied.
+Skipping QS/regtest-eht-guess because its requirements are not satisfied.
+Skipping QS/regtest-elpa-2 because its requirements are not satisfied.
+Skipping Fist/regtest-mace because its requirements are not satisfied.
+Skipping Fist/regtest-plumed2 because its requirements are not satisfied.
+Skipping 419 test directories because of --restrictdir.
+Launched 41 test directories and 14 worker...
+
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/xTB/regtest-1
+    ch2o.inp                                                                              -7.844565703           OK (   1.51 sec)
+    ch2o_geo.inp                                                                           -7.84652941           OK (   1.76 sec)
+    ch2o_lsd.inp                                                                          -7.202523588           OK (   2.43 sec)
+    ch2o_smear.inp                                                                        -7.197538504           OK (   1.89 sec)
+    tmol.inp                                                                              -41.90845661           OK (   1.99 sec)
+    h2.inp                                                                                -1.034582236           OK (   1.29 sec)
+    h2_kab.inp                                                                           -0.9981670907           OK (   1.05 sec)
+    h2o-md.inp                                                                              -185.02391           OK (   8.88 sec)
+    h2o_str.inp                                                                           -5.764792851           OK (   4.28 sec)
+    h2o_strsym.inp                                                                                   -           OK (   2.52 sec)
+    h2o-atprop.inp                                                                        -185.0421175           OK (   7.32 sec)
+    h2o-atprop0.inp                                                                       -187.4549916           OK (   2.19 sec)
+    si_geo.inp                                                                            -14.38878937           OK (   1.98 sec)
+    si_kp.inp                                                                             -14.68519396           OK (   5.28 sec)
+    h2o_dimer.inp                                                                         -11.54506384           OK (   1.52 sec)
+    ghost.inp                                                                             -1.034582219           OK (   1.02 sec)
+    tcif.inp                                                                               -27.7164984           OK (   1.35 sec)
+    cds.inp                                                                               -4.429594389           OK (   0.98 sec)
+    cds_debug.inp                                                                                6e-08           OK (   1.66 sec)
+    cds_noflex.inp                                                                        -4.429594657           OK (   1.31 sec)
+    oh_ewald_1.inp:E_total                                                                -5.429139712           OK (   1.55 sec)
+    oh_ewald_1.inp:M031                                                                   -359.5826746           OK
+    oh_ewald_2.inp:E_total                                                                -5.429139712           OK (   1.45 sec)
+    oh_ewald_2.inp:M031                                                                   -359.5826747           OK
+    nacl_dipole.inp:TB_periodic_dipole_x                                                    4.39154176           OK (   1.14 sec)
+    nacl_dipole.inp:TB_periodic_dipole_derivative_x                                         0.00015493           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/xTB/regtest-1 (1 of 41) done in 56.34 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rtbse-linearized-rirs
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_1st_excit_ener                                          16.8332           OK (  10.04 sec)
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_2nd_excit_ener                                          28.9929           OK
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_3rd_excit_ener                                          38.5495           OK
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_static_pol_xx                                      0.6287187721           OK
+    h2_linrtbse_abba_rirs_nodiag.inp                                                      0.6287187721           OK (  10.76 sec)
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_1st_excit_ener                                     16.8324           OK (   9.86 sec)
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_2nd_excit_ener                                     29.0027           OK
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_3rd_excit_ener                                      38.618           OK
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_static_pol_xx                                 0.6287283868           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_1st_excit_ener                               22.6814           OK (   9.44 sec)
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_2nd_excit_ener                               34.5761           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_3rd_excit_ener                               44.6173           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_static_pol_xx                           0.9685029472           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_1st_excit_ener                                         9.2925           OK (   8.70 sec)
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_2nd_excit_ener                                        20.9771           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_3rd_excit_ener                                        31.2973           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_static_pol_xx                                     15.86734879           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_dipole_response_x                               3.1349117e-05           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_1st_excit_ener                                        8.2019           OK (   4.03 sec)
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_2nd_excit_ener                                       20.6813           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_3rd_excit_ener                                       30.8335           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_static_pol_xx                                    9.657887428           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_dipole_response_x                               2.172365e-05           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_1st_excit_ener                                  21.5096           OK (   3.01 sec)
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_2nd_excit_ener                                  33.8565           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_3rd_excit_ener                                  45.7601           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_static_pol_xx                               1.077602636           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_1st_excit_ener                                       8.6363           OK (   3.44 sec)
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_2nd_excit_ener                                       19.955           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_3rd_excit_ener                                      29.9833           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_static_pol_xx                                  0.4317375122           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_1st_excit_ener                                   20.8453           OK (   4.52 sec)
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_2nd_excit_ener                                   33.4423           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_3rd_excit_ener                                   45.0843           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_static_pol_xx                                3.431895932           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_dipole_response_x                         -2.8177919e-05           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rtbse-linearized-rirs (2 of 41) done in 63.82 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-cubic
+    scGW0_H2O_PBE_default_values.inp                                                           17.2026           OK (   4.54 sec)
+    evGW_H2O_PBE_default_values.inp                                                            17.5131           OK (   3.90 sec)
+    G0W0_H2O_PBE_GAPW.inp                                                                      16.6994           OK (   4.48 sec)
+    G0W0_H2O_PBE0.inp                                                                          16.7298           OK (   5.38 sec)
+    G0W0_H2O_PBE0_30_pts.inp                                                                   15.6066           OK (   6.14 sec)
+    G0W0_H2O_PBE0_30_pts_minimax_regularization.inp                                            15.9636           OK (   5.93 sec)
+    scGW0_and_evGW_H2O_PBE0_trunc_minimax.inp                                             -17.10848901           OK (   4.02 sec)
+    scGW0_H2O_PBE0_trunc_minimax_RI_HFX.inp                                               -13.19109364           OK (   4.04 sec)
+    G0W0_H2O_PBE_periodic.inp                                                                  16.5558           OK (   6.08 sec)
+    G0W0_H2O_PBE_cholesky_off.inp                                                              21.3771           OK (   5.83 sec)
+    G0W0_OH_PBE.inp                                                                            11.7884           OK (   6.35 sec)
+    G0W0_OH_PBE_svd.inp                                                                        11.7884           OK (   5.47 sec)
+    G0W0_OH_PBE_ADMM.inp                                                                       11.4878           OK (  11.66 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-cubic (3 of 41) done in 73.82 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-scalable-gw-kpoints
+    07_G0W0_periodic_H2Te_kp_sampling_SCF.inp                                                   10.383           OK (  16.44 sec)
+    07_G0W0_periodic_H2Te_kp_sampling_SCF_occ.inp                                               10.377           OK (  15.11 sec)
+    07_G0W0_periodic_H2Te_kp_sampling_SCF_virt.inp                                              10.381           OK (  12.49 sec)
+    07_G0W0_periodic_H2Te_kp_sampling_SCF_occ_virt_smear.inp                                    10.382           OK (  12.96 sec)
+    07_G0W0_periodic_H2Te_kp_sampling_SCF_kpsym.inp                                             10.383           OK (  15.03 sec)
+    07_G0W0_periodic_H2Te_kp_sampling_SCF_kpsym_occ_virt_smear.inp                              10.382           OK (  14.54 sec)
+    08_G0W0_periodic_H2Te_kp_sampling_SCF_FREQ_MAX_FIT_10_eV.inp                                10.872           OK (  16.12 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-scalable-gw-kpoints (4 of 41) done in 102.69 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace-kp
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_RIRS_HOMO                                                -4.622           OK (   7.32 sec)
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_RIRS_LUMO                                                  18.5           OK
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_G0W0_indirect_gap                                        23.123           OK
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_G0W0_direct_gap                                          23.211           OK
+    10_RIRS_G0W0_PBE_periodic_AUTO_RI_H2.inp:Auto_RI_Size                                           12           OK (   7.19 sec)
+    10_RIRS_G0W0_PBE_periodic_AUTO_RI_H2.inp:E_G0W0_indirect_gap                                23.112           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_RIRS_HOMO                                          -10.38           OK (   7.10 sec)
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_RIRS_LUMO                                          24.007           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_G0W0_indirect_gap                                  34.387           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_G0W0_direct_gap                                    34.387           OK
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:Auto_RI_Size                                            8           OK (   4.85 sec)
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:E_G0W0_indirect_gap                                25.932           OK
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:E_G0W0_direct_gap                                  26.817           OK
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:Auto_RI_Size                                             8           OK (   3.90 sec)
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:E_G0W0_indirect_gap                                 25.997           OK
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:E_G0W0_direct_gap                                   26.322           OK
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:Auto_RI_Size                                              8           OK (   4.67 sec)
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:E_G0W0_indirect_gap                                      26           OK
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:E_G0W0_direct_gap                                    26.325           OK
+    16_RIRS_G0W0_PBE0_ADMM_periodic_H2.inp:E_RIRS_HOMO                                         -10.431           OK (  12.97 sec)
+    16_RIRS_G0W0_PBE0_ADMM_periodic_H2.inp:E_G0W0_indirect_gap                                  34.384           OK
+    17_RIRS_G0W0_PBE_periodic_H2_all_electron.inp:E_RIRS_HOMO                                  -15.649           OK (   4.44 sec)
+    17_RIRS_G0W0_PBE_periodic_H2_all_electron.inp:E_G0W0_indirect_gap                           20.281           OK
+    18_RIRS_G0W0_PBE_H_finite_temperature.inp:E_G0W0_metallic_band_minimum                       2.672           OK (   1.53 sec)
+    18_RIRS_G0W0_PBE_H_finite_temperature.inp:RIRS_GW_plasma_frequency                        3.730777           OK
+    18_RIRS_G0W0_PBE_H_finite_temperature.inp:RIRS_GW_Thomas_Fermi_wave_vector                2.326235           OK
+    19_RIRS_G0W0_PBE_periodic_H2_smear_insulator_T0.inp:E_RIRS_HOMO                             -10.38           OK (   6.04 sec)
+    19_RIRS_G0W0_PBE_periodic_H2_smear_insulator_T0.inp:E_G0W0_indirect_gap                     34.387           OK
+    20_RIRS_G0W0_PBE_H_finite_temperature_UKS.inp:E_G0W0_metallic_band_minimum                   2.045           OK (   1.51 sec)
+    20_RIRS_G0W0_PBE_H_finite_temperature_UKS.inp:RIRS_GW_plasma_frequency                    7.765269           OK
+    20_RIRS_G0W0_PBE_H_finite_temperature_UKS.inp:RIRS_GW_Thomas_Fermi_wave_vector            4.760164           OK
+    21_RIRS_G0W0_PBE_2D_H_finite_temperature.inp:E_G0W0_metallic_band_minimum                    1.071           OK (   4.10 sec)
+    21_RIRS_G0W0_PBE_2D_H_finite_temperature.inp:RIRS_GW_2D_Thomas_Fermi_wave_vector         15.517931           OK
+    22_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_1.inp:Auto_RI_Pool_Size                                20           OK (   4.70 sec)
+    22_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_1.inp:Auto_RI_Size                                      8           OK
+    22_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_1.inp:E_G0W0_indirect_gap                          22.641           OK
+    22_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_1.inp:E_G0W0_direct_gap                             23.51           OK
+    23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0.inp:Auto_RI_Pool_Size                                14           OK (   4.49 sec)
+    23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0.inp:Auto_RI_Size                                      6           OK
+    23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0.inp:E_G0W0_indirect_gap                            22.7           OK
+    23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0.inp:E_G0W0_direct_gap                            23.591           OK
+    24_RIRS_G0W0_PBE_periodic_H2_k1.inp:E_RIRS_HOMO                                            -10.952           OK (   6.57 sec)
+    24_RIRS_G0W0_PBE_periodic_H2_k1.inp:E_RIRS_LUMO                                             25.036           OK
+    24_RIRS_G0W0_PBE_periodic_H2_k1.inp:E_G0W0_direct_gap                                       35.988           OK
+    25_RIRS_G0W0_PBE_LiH_all_electron_frozen_core.inp:E_G0W0_indirect_gap                       13.963           OK (  16.77 sec)
+    25_RIRS_G0W0_PBE_LiH_all_electron_frozen_core.inp:E_G0W0_direct_gap                          13.97           OK
+    26_RIRS_G0W0_PBE_periodic_H2Se_SOC.inp:E_SCF_SOC_gap                                         8.982           OK (   2.64 sec)
+    26_RIRS_G0W0_PBE_periodic_H2Se_SOC.inp:E_G0W0_direct_gap                                    14.481           OK
+    26_RIRS_G0W0_PBE_periodic_H2Se_SOC.inp:E_G0W0_SOC_gap                                       14.461           OK
+    27_RIRS_G0W0_PBE_2D_AUTO_RI_H2_k1.inp:Auto_RI_Size                                               8           OK (   1.92 sec)
+    27_RIRS_G0W0_PBE_2D_AUTO_RI_H2_k1.inp:E_G0W0_indirect_gap                                    25.77           OK
+    27_RIRS_G0W0_PBE_2D_AUTO_RI_H2_k1.inp:E_G0W0_direct_gap                                     26.028           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace-kp (5 of 41) done in 102.71 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-1-spglib
+    aln_wannier90_metric.inp                                                                 3.553e-15           OK (   6.67 sec)
+    c_gapw_kpsym.inp:E_total                                                              -302.0626067           OK (  10.05 sec)
+    c_gapw_kpsym.inp:N_special_kpoints                                                               1           OK
+    c_gapw_spglib_method.inp:E_total                                                      -302.0626067           OK (   8.11 sec)
+    c_gapw_spglib_method.inp:N_special_kpoints                                                       1           OK
+    c_gapw_spglib_backend.inp:E_total                                                     -302.0626067           OK (   8.03 sec)
+    c_gapw_spglib_backend.inp:N_special_kpoints                                                      1           OK
+    c_gapwxc_kpsym.inp:E_total                                                            -45.66746893           OK (   7.51 sec)
+    c_gapwxc_kpsym.inp:N_special_kpoints                                                             1           OK
+    c_gapwxc_spglib_backend.inp:E_total                                                   -45.66746893           OK (   7.17 sec)
+    c_gapwxc_spglib_backend.inp:N_special_kpoints                                                    1           OK
+    h_fcc_sym_red.inp:E_total                                                             -4.350254893           OK (   2.80 sec)
+    h_fcc_sym_red.inp:N_special_kpoints                                                              1           OK
+    h_fcc_sym_red_fft.inp:E_total                                                         -4.350254893           OK (   2.83 sec)
+    h_fcc_sym_red_fft.inp:N_special_kpoints                                                          1           OK
+    h_fcc_spglib_method.inp:E_total                                                       -4.350254893           OK (   3.18 sec)
+    h_fcc_spglib_method.inp:N_special_kpoints                                                        1           OK
+    h_fcc_spglib_backend.inp:E_total                                                      -4.350254893           OK (   2.74 sec)
+    h_fcc_spglib_backend.inp:N_special_kpoints                                                       1           OK
+    h_fcc_macdonald_spglib_backend.inp:E_total                                            -4.350254893           OK (   2.74 sec)
+    h_fcc_macdonald_spglib_backend.inp:N_special_kpoints                                             1           OK
+    h_fcc_general_spglib_backend.inp:E_total                                              -4.345243884           OK (   4.10 sec)
+    h_fcc_general_spglib_backend.inp:N_special_kpoints                                               1           OK
+    h_fcc_general_wannier90_spglib.inp:E_total                                            -4.345243884           OK (   5.40 sec)
+    h_fcc_general_wannier90_spglib.inp:N_special_kpoints                                             1           OK
+    h_fcc_general_wannier90_spglib.inp:WANNIER90_SCF_MO_REUSE                                        -           OK
+    h_fcc_general_wannier90_spglib.inp:TextPresent                                                   -           OK
+    h_fcc_macdonald_wannier90_spglib.inp:E_total                                          -4.345243884           OK (   4.68 sec)
+    h_fcc_macdonald_wannier90_spglib.inp:N_special_kpoints                                           1           OK
+    h_fcc_macdonald_wannier90_spglib.inp:WANNIER90_SCF_MO_REUSE                                      -           OK
+    h_fcc_macdonald_wannier90_spglib.inp:TextPresent                                                 -           OK
+    h_fcc_general_spglib_method_k290_backend.inp:E_total                                  -4.345243884           OK (   4.34 sec)
+    h_fcc_general_spglib_method_k290_backend.inp:N_special_kpoints                                   1           OK
+    h_fcc_general_geo_opt_spglib_backend.inp:E_total                                      -4.345243882           OK (   9.86 sec)
+    h_fcc_general_geo_opt_spglib_backend.inp:N_special_kpoints                                       1           OK
+    h_fcc_spglib_backend_4.inp:E_total                                                    -4.314458922           OK (   2.68 sec)
+    h_fcc_spglib_backend_4.inp:N_special_kpoints                                                     4           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:E_total                            -4.309643107           OK (   9.87 sec)
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:N_special_kpoints                             4           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:WANNIER90_SCF_MO_REUSE                        -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:TextPresent                                   -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:TextPresent                                   -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:TextPresent                                   -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate_spglib.inp:TextPresent                                   -           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-1-spglib (6 of 41) done in 102.76 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rtbse-linearized
+    h2_linrtbse_tda.inp:LinRTBSE_1st_excit_ener                                                17.4365           OK (   6.25 sec)
+    h2_linrtbse_tda.inp:LinRTBSE_2nd_excit_ener                                                29.2107           OK
+    h2_linrtbse_tda.inp:LinRTBSE_3rd_excit_ener                                                 38.908           OK
+    h2_linrtbse_tda.inp:LinRTBSE_static_pol_xx                                            0.8478782044           OK
+    h2_linrtbse_tda_ks.inp:LinRTBSE_1st_excit_ener                                              8.6379           OK (   4.22 sec)
+    h2_linrtbse_tda_ks.inp:LinRTBSE_2nd_excit_ener                                             19.9555           OK
+    h2_linrtbse_tda_ks.inp:LinRTBSE_3rd_excit_ener                                             29.9845           OK
+    h2_linrtbse_tda_ks.inp:LinRTBSE_static_pol_xx                                           2.55615866           OK
+    h2_linrtbse_tda_ks.inp:LinRTBSE_dipole_response_x                                  2.255065836e-05           OK
+    h2_linrtbse_abba.inp:LinRTBSE_1st_excit_ener                                               16.8353           OK (   2.98 sec)
+    h2_linrtbse_abba.inp:LinRTBSE_2nd_excit_ener                                               28.9937           OK
+    h2_linrtbse_abba.inp:LinRTBSE_3rd_excit_ener                                               38.5515           OK
+    h2_linrtbse_abba.inp:LinRTBSE_static_pol_xx                                           0.6286817279           OK
+    h2_linrtbse_tda_kernels_off.inp:LinRTBSE_1st_excit_ener                                    24.8723           OK (   2.82 sec)
+    h2_linrtbse_tda_kernels_off.inp:LinRTBSE_2nd_excit_ener                                    37.1759           OK
+    h2_linrtbse_tda_kernels_off.inp:LinRTBSE_3rd_excit_ener                                    48.0116           OK
+    h2_linrtbse_tda_kernels_off.inp:LinRTBSE_static_pol_xx                                 1.158434698           OK
+    h2_linrtbse_abba_kernels_off.inp:LinRTBSE_1st_excit_ener                                   24.8723           OK (   3.27 sec)
+    h2_linrtbse_abba_kernels_off.inp:LinRTBSE_2nd_excit_ener                                   37.1759           OK
+    h2_linrtbse_abba_kernels_off.inp:LinRTBSE_3rd_excit_ener                                   48.0116           OK
+    h2_linrtbse_abba_kernels_off.inp:LinRTBSE_static_pol_xx                                1.158434698           OK
+    h2_linrtbse_abba_cutoff.inp:LinRTBSE_1st_excit_ener                                        16.8524           OK (   3.72 sec)
+    h2_linrtbse_abba_cutoff.inp:LinRTBSE_2nd_excit_ener                                        29.0395           OK
+    h2_linrtbse_abba_cutoff.inp:LinRTBSE_3rd_excit_ener                                        38.5752           OK
+    h2_linrtbse_abba_cutoff.inp:LinRTBSE_static_pol_xx                                    0.6275324811           OK
+    h2_linrtbse_tda_static_pol_enforce_dt.inp:LinRTBSE_1st_excit_ener                          17.4365           OK (   2.79 sec)
+    h2_linrtbse_tda_static_pol_enforce_dt.inp:LinRTBSE_2nd_excit_ener                          29.2107           OK
+    h2_linrtbse_tda_static_pol_enforce_dt.inp:LinRTBSE_3rd_excit_ener                           38.908           OK
+    h2_linrtbse_tda_static_pol_enforce_dt.inp:LinRTBSE_static_pol_xx                       1.194165405           OK
+    h2_linrtbse_tda_static_pol_shift_enforce_dt.inp:LinRTBSE_1st_excit_ener                    17.4365           OK (   2.93 sec)
+    h2_linrtbse_tda_static_pol_shift_enforce_dt.inp:LinRTBSE_2nd_excit_ener                    29.2107           OK
+    h2_linrtbse_tda_static_pol_shift_enforce_dt.inp:LinRTBSE_3rd_excit_ener                     38.908           OK
+    h2_linrtbse_tda_static_pol_shift_enforce_dt.inp:LinRTBSE_static_pol_xx                 1.194312191           OK
+    h2_linrtbse_tda_static_pol_shift_enforce_dt.inp:LinRTBSE_first_peak_shift                24.872251           OK
+    h2_linrtbse_abba_ks.inp:LinRTBSE_1st_excit_ener                                             8.0564           OK (   3.87 sec)
+    h2_linrtbse_abba_ks.inp:LinRTBSE_2nd_excit_ener                                             19.762           OK
+    h2_linrtbse_abba_ks.inp:LinRTBSE_3rd_excit_ener                                            29.7579           OK
+    h2_linrtbse_abba_ks.inp:LinRTBSE_static_pol_xx                                         1.656741549           OK
+    h2_linrtbse_abba_ks.inp:LinRTBSE_dipole_response_x                                 1.484081547e-05           OK
+    h2o_linrtbse_scf.inp                                                                  -17.16127056           OK (   5.96 sec)
+    h2o_linrtbse_tda.inp:LinRTBSE_1st_excit_ener                                                2.4967           OK (   6.16 sec)
+    h2o_linrtbse_tda.inp:LinRTBSE_2nd_excit_ener                                                4.5194           OK
+    h2o_linrtbse_tda.inp:LinRTBSE_3rd_excit_ener                                                5.0504           OK
+    h2o_linrtbse_tda.inp:LinRTBSE_static_pol_xx                                            4.969687235           OK
+    h2o_linrtbse_abba.inp:LinRTBSE_1st_excit_ener                                               2.4265           OK (   5.76 sec)
+    h2o_linrtbse_abba.inp:LinRTBSE_2nd_excit_ener                                               4.5089           OK
+    h2o_linrtbse_abba.inp:LinRTBSE_3rd_excit_ener                                               4.9376           OK
+    h2o_linrtbse_abba.inp:LinRTBSE_static_pol_xx                                           3.692876467           OK
+    h2_linrtbse_tda_ks_screened.inp:LinRTBSE_1st_excit_ener                                     9.2942           OK (   3.30 sec)
+    h2_linrtbse_tda_ks_screened.inp:LinRTBSE_2nd_excit_ener                                    20.9777           OK
+    h2_linrtbse_tda_ks_screened.inp:LinRTBSE_3rd_excit_ener                                    31.2987           OK
+    h2_linrtbse_tda_ks_screened.inp:LinRTBSE_static_pol_xx                                 2.758820435           OK
+    h2_linrtbse_tda_ks_screened.inp:LinRTBSE_dipole_response_x                         2.393676847e-05           OK
+    h2_linrtbse_abba_alpha.inp:LinRTBSE_1st_excit_ener                                         26.0823           OK (   3.61 sec)
+    h2_linrtbse_abba_alpha.inp:LinRTBSE_2nd_excit_ener                                          38.369           OK
+    h2_linrtbse_abba_alpha.inp:LinRTBSE_3rd_excit_ener                                         48.9037           OK
+    h2_linrtbse_abba_alpha.inp:LinRTBSE_static_pol_xx                                      1.016570508           OK
+    h2_hf_linrtbse_abba_tdhf.inp:LinRTBSE_1st_excit_ener                                       16.5248           OK (   6.03 sec)
+    h2_hf_linrtbse_abba_tdhf.inp:LinRTBSE_2nd_excit_ener                                       28.4737           OK
+    h2_hf_linrtbse_abba_tdhf.inp:LinRTBSE_3rd_excit_ener                                       39.8265           OK
+    h2_hf_linrtbse_abba_tdhf.inp:LinRTBSE_static_pol_xx                                   0.6751778597           OK
+    h2_hf_linrtbse_tda_rpa.inp:LinRTBSE_1st_excit_ener                                         29.2308           OK (   2.35 sec)
+    h2_hf_linrtbse_tda_rpa.inp:LinRTBSE_2nd_excit_ener                                         42.3643           OK
+    h2_hf_linrtbse_tda_rpa.inp:LinRTBSE_3rd_excit_ener                                         55.9292           OK
+    h2_hf_linrtbse_tda_rpa.inp:LinRTBSE_static_pol_xx                                      1.395915252           OK
+    h2_linrtbse_abba_ks_screened.inp:LinRTBSE_1st_excit_ener                                    8.2035           OK (   3.37 sec)
+    h2_linrtbse_abba_ks_screened.inp:LinRTBSE_2nd_excit_ener                                   20.6818           OK
+    h2_linrtbse_abba_ks_screened.inp:LinRTBSE_3rd_excit_ener                                   30.8346           OK
+    h2_linrtbse_abba_ks_screened.inp:LinRTBSE_static_pol_xx                                1.488275991           OK
+    h2_linrtbse_abba_ks_screened.inp:LinRTBSE_dipole_response_x                        1.330055847e-05           OK
+    h2_linrtbse_tda_rpa_gw.inp:LinRTBSE_1st_excit_ener                                         29.6389           OK (   2.64 sec)
+    h2_linrtbse_tda_rpa_gw.inp:LinRTBSE_2nd_excit_ener                                         42.0964           OK
+    h2_linrtbse_tda_rpa_gw.inp:LinRTBSE_3rd_excit_ener                                         53.3937           OK
+    h2_linrtbse_tda_rpa_gw.inp:LinRTBSE_static_pol_xx                                      1.398742822           OK
+    h2_linrtbse_tda_field_gauss.inp:LinRTBSE_static_pol_xx                                 4.714729128           OK (   7.42 sec)
+    h2_linrtbse_tda_field_gauss.inp:LinRTBSE_dipole_response_x                        -8.493405993e-05           OK
+    h2_linrtbse_tda_field_gauss.inp:LinRTBSE_field_t0_x                                 1.52299797e-13           OK
+    h2_linrtbse_tda_field_carrier.inp                                                  7.770397607e-05           OK (   6.24 sec)
+    h2_linrtbse_tda_field_custom.inp                                                   8.414644207e-05           OK (   7.00 sec)
+    h2_linrtbse_tda_field_shift.inp:LinRTBSE_static_pol_xx                                 4.714722974           OK (   6.69 sec)
+    h2_linrtbse_tda_field_shift.inp:LinRTBSE_first_peak_shift                                 24.87225           OK
+    h2_linrtbse_tda_field_shift.inp:LinRTBSE_max_timestep                                      16.6276           OK
+    h2_linrtbse_tda_field_auto_dt.inp:LinRTBSE_static_pol_xx                               10.55979908           OK (   4.24 sec)
+    h2_linrtbse_tda_field_auto_dt.inp:LinRTBSE_propagation_steps                                    16           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rtbse-linearized (7 of 41) done in 103.63 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-nonlinear-optics
+    h2-inversion.inp:NLO_chi2_3d_zzz_real                                             -2.447591204e-25           OK (  14.45 sec)
+    h2-inversion.inp:NLO_chi2_3d_zzz_imag                                             -3.786331117e-27           OK
+    h2-chi5-selected.inp:NLO_chi5_3d_zz_real                                          -5.836205998e-45           OK (  16.25 sec)
+    h2-chi5-selected.inp:NLO_chi5_3d_zz_imag                                          -9.026244227e-47           OK
+    geo-chi2-scalar.inp:NLO_chi2_3d_zzz_real                                           1.319841941e-11           OK (   9.22 sec)
+    geo-chi2-scalar.inp:NLO_chi2_3d_zzz_imag                                           2.893996042e-13           OK
+    geo-chi2-scalar.inp:NLO_T1_T2_fs                                                                30           OK
+    geo-chi2-scalar.inp:NLO_chi2_3d_xxz_real                                          -8.213368352e-14           OK
+    geo-chi2-scalar.inp:NLO_chi2_3d_xxz_imag                                          -3.860605932e-15           OK
+    geo-chi2-scalar-explicit-times.inp:NLO_chi2_3d_zzz_real                            1.319841941e-11           OK (   9.32 sec)
+    geo-chi2-scalar-explicit-times.inp:NLO_chi2_3d_zzz_imag                            2.893996042e-13           OK
+    geo-chi2-scalar-explicit-times.inp:NLO_T1_T2_fs                                                 30           OK
+    geo-chi2-t1-t2-equal.inp:NLO_chi2_3d_zzz_real                                      1.319841941e-11           OK (   7.70 sec)
+    geo-chi2-t1-t2-equal.inp:NLO_chi2_3d_zzz_imag                                      2.893996042e-13           OK
+    geo-chi3-scalar.inp:NLO_chi3_3d_zz_real                                            5.215765355e-22           OK (   9.80 sec)
+    geo-chi3-scalar.inp:NLO_chi3_3d_zz_imag                                            1.682883472e-23           OK
+    geo-chi4-selected.inp:NLO_chi4_3d_zz_real                                          1.063473886e-31           OK (   9.34 sec)
+    geo-chi4-selected.inp:NLO_chi4_3d_zz_imag                                          7.082992886e-33           OK
+    geo-chi5-selected.inp:NLO_chi5_3d_zz_real                                          9.308854353e-41           OK (   8.81 sec)
+    geo-chi5-selected.inp:NLO_chi5_3d_zz_imag                                          1.272714209e-42           OK
+    geo-chi5-t1-t2.inp:NLO_chi5_3d_zz_real                                             9.308674074e-41           OK (   9.54 sec)
+    geo-chi5-t1-t2.inp:NLO_chi5_3d_zz_imag                                             1.406866217e-42           OK
+    geo-chi5-t1-t2.inp:NLO_T1_fs                                                                   300           OK
+    geo-chi5-t1-t2.inp:NLO_T2_fs                                                                    30           OK
+    geo-chi5-t1-t2.inp:NLO_hbar_T1_meV                                                             2.2           OK
+    geo-chi5-t1-t2.inp:NLO_hbar_T2_meV                                                            21.9           OK
+    geo-chi5-t1-t2.inp:NLO_transition_width_meV                                                     25           OK
+    h2-chi3-mixed-2k.inp:NLO_chi3_3d_zz_real                                          -8.061690528e-25           OK (   6.14 sec)
+    h2-chi3-mixed-2k.inp:NLO_chi3_3d_zz_imag                                          -2.336715039e-26           OK
+    geo-chi2-range.inp:NLO_chi2_3d_zzz_real_first                                      1.319841941e-11           OK (   7.12 sec)
+    geo-chi2-range.inp:NLO_chi2_3d_zzz_imag_first                                      2.893996042e-13           OK
+    geo-chi2-range.inp:NLO_chi2_3d_zzz_real                                            1.496974283e-11           OK
+    geo-chi2-range.inp:NLO_chi2_3d_zzz_imag                                            3.234783398e-13           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-nonlinear-optics (8 of 41) done in 107.70 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-cubic-scaling-2
+    H2O_md.inp                                                                            -17.13943935           OK (   3.49 sec)
+    H2O_md_periodic.inp                                                                   -17.14567353           OK (   7.94 sec)
+    H2O_dh_admm.inp                                                                       -17.39671387           OK (   4.80 sec)
+    H2O_dh_meta.inp                                                                       -17.17072223           OK (   4.92 sec)
+    H2O_dh_stress.inp                                                                      241954.6604           OK (   6.25 sec)
+    CH3_md_admm.inp                                                                       -7.377129467           OK (   6.00 sec)
+    CH3_md_periodic.inp                                                                   -6.850437055           OK (   8.65 sec)
+    H2O_added_mos.inp                                                                                -           OK (   5.85 sec)
+    H2O_md_write_restart.inp:RPA_minimax_E_GAP                                            0.1480743029           OK (   2.03 sec)
+    H2O_md_write_restart.inp:M011                                                         -17.10396967           OK
+    H2O_md_read_restart.inp:RPA_minimax_E_GAP_first                                       0.1480743029           OK (   2.17 sec)
+    H2O_md_read_restart.inp:M011                                                          -17.10396967           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-cubic-scaling-2 (9 of 41) done in 52.10 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-realspace-kp-forces
+    01_RIRS_RPA_PBE_periodic_H2_forces_stress.inp:M011                                   -0.9386297559           OK (   3.77 sec)
+    01_RIRS_RPA_PBE_periodic_H2_forces_stress.inp:FIST_atom_1_force_x                      0.104787623           OK
+    01_RIRS_RPA_PBE_periodic_H2_forces_stress.inp:M031                                    -77322.86842           OK
+    02_RIRS_RPA_PBE_periodic_H2_forces_stress_even_k.inp:M011                            -0.9392563404           OK (   6.39 sec)
+    02_RIRS_RPA_PBE_periodic_H2_forces_stress_even_k.inp:FIST_atom_1_force_x               0.100111956           OK
+    02_RIRS_RPA_PBE_periodic_H2_forces_stress_even_k.inp:M031                             -70780.14515           OK
+    03_RIRS_RPA_PBE_periodic_H3_open_shell_forces_stress.inp:M011                         -1.280039109           OK (   9.92 sec)
+    03_RIRS_RPA_PBE_periodic_H3_open_shell_forces_stress.inp:FIST_atom_1_force_x          -0.011412425           OK
+    03_RIRS_RPA_PBE_periodic_H3_open_shell_forces_stress.inp:QS_atom_2_force_y           -0.0122703107           OK
+    03_RIRS_RPA_PBE_periodic_H3_open_shell_forces_stress.inp:M031                          1719.384492           OK
+    04_RIRS_RPA_PBE_H2_acute_cell_forces.inp:M011                                        -0.9495589372           OK (  10.43 sec)
+    04_RIRS_RPA_PBE_H2_acute_cell_forces.inp:FIST_atom_1_force_x                          0.0629078023           OK
+    05_RIRS_RPA_PBE_periodic_H2_forces_d_lP_quadrature.inp:M011                          -0.8848601671           OK (  11.73 sec)
+    05_RIRS_RPA_PBE_periodic_H2_forces_d_lP_quadrature.inp:FIST_atom_1_force_x            0.0980801789           OK
+    06_RIRS_RPA_PBE_H3_finite_temperature_forces_stress.inp:M011                          -1.244387192           OK (   6.07 sec)
+    06_RIRS_RPA_PBE_H3_finite_temperature_forces_stress.inp:FIST_atom_1_force_x          -0.0406294799           OK
+    06_RIRS_RPA_PBE_H3_finite_temperature_forces_stress.inp:M031                          -29975.63937           OK
+    07_RIRS_RPA_PBE_H2_all_electron_GAPW_forces_stress.inp:M011                           -1.181216856           OK (   8.74 sec)
+    07_RIRS_RPA_PBE_H2_all_electron_GAPW_forces_stress.inp:FIST_atom_1_force_x            0.0299417161           OK
+    07_RIRS_RPA_PBE_H2_all_electron_GAPW_forces_stress.inp:QS_atom_2_force_y            -0.00791789492           OK
+    07_RIRS_RPA_PBE_H2_all_electron_GAPW_forces_stress.inp:M031                           -15428.89744           OK
+    08_RIRS_RPA_PBE_slab_H2_forces_stress.inp:M011                                       -0.9375524937           OK (   3.95 sec)
+    08_RIRS_RPA_PBE_slab_H2_forces_stress.inp:FIST_atom_1_force_x                          0.100445852           OK
+    08_RIRS_RPA_PBE_slab_H2_forces_stress.inp:M031                                        -29953.66521           OK
+    09_RIRS_RPA_PBE_wire_H2_forces.inp:M011                                              -0.9392750199           OK (   7.59 sec)
+    09_RIRS_RPA_PBE_wire_H2_forces.inp:FIST_atom_1_force_x                                0.0990075375           OK
+    H2_forces_stress-cc-pvdz.inp:M011                                                     -1.196641852           OK (  14.67 sec)
+    H2_forces_stress-cc-pvdz.inp:FIST_atom_1_force_x                                    -0.00752420642           OK
+    H2_forces_stress-cc-pvdz.inp:M031                                                      8594.106588           OK
+    10_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_forces_stress.inp:E_RIRS_RPA_correlation     -0.0482617056           OK (  15.57 sec)
+    10_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_forces_stress.inp:M011              -7.792820592           OK
+    10_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_forces_stress.inp:FIST_atom_1_force_x      0.0125533812           OK
+    10_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_forces_stress.inp:QS_atom_2_force_y     -0.0067397816           OK
+    10_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_forces_stress.inp:M031              -157276.1777           OK
+    11_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_off_grid_forces_stress.inp:E_RIRS_RPA_correlation     -0.0593592609           OK (  18.61 sec)
+    11_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_off_grid_forces_stress.inp:M011      -7.522022648           OK
+    11_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_off_grid_forces_stress.inp:FIST_atom_1_force_x     0.00490408097           OK
+    11_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_off_grid_forces_stress.inp:QS_atom_2_force_y    -0.00241250602           OK
+    11_RIRS_RPA_PBE_LiH_all_electron_GAPW_frozen_core_off_grid_forces_stress.inp:M031      -105825.3179           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-realspace-kp-forces (10 of 41) done in 117.43 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-3
+    bn1.inp                                                                                         27           OK (   1.78 sec)
+    ch1.inp:E_total                                                                       -12.18193781           OK (   2.14 sec)
+    ch1.inp:S2_estimate                                                                       0.787459           OK
+    ch2.inp:E_total                                                                       -12.18193781           OK (   1.67 sec)
+    ch2.inp:S2_estimate                                                                       0.539058           OK
+    ch3.inp:E_total                                                                       -12.18193781           OK (   1.77 sec)
+    ch3.inp:S2_estimate                                                                       0.437608           OK
+    cc1.inp                                                                               -45.38991666           OK (  13.38 sec)
+    cc2.inp                                                                               -45.38991636           OK (  13.47 sec)
+    cc3.inp                                                                               -45.38991663           OK (  14.50 sec)
+    cc4.inp                                                                               -45.38991636           OK (  12.23 sec)
+    cc5.inp                                                                               -45.38991636           OK (  14.07 sec)
+    cc6.inp                                                                               -45.38991636           OK (  14.34 sec)
+    cc7.inp:M011                                                                          -45.38991636           OK (  12.97 sec)
+    cc7.inp:gext                                                                          0.0207926464           OK
+    cc8.inp:M011                                                                          -45.38991636           OK (  12.70 sec)
+    cc8.inp:gext                                                                          0.2345242309           OK
+    cc9.inp                                                                                -45.2700166           OK (   6.57 sec)
+    he_kpoint_symmetry_openmp.inp                                                         -11.23084552           OK (   1.51 sec)
+    H_relax_multiplicity.inp                                                             -0.3228813181           OK (   2.34 sec)
+    O2_relax_multiplicity.inp:E_total                                                     -31.85188663           OK (   1.58 sec)
+    O2_relax_multiplicity.inp:Integrated_spin_density                                      1.999998088           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-3 (11 of 41) done in 127.02 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-4
+    he_ot_fixed.inp:E_total                                                               -2.894663581           OK (   0.97 sec)
+    he_ot_fixed.inp:N_special_kpoints                                                                4           OK
+    he_ot_fixed_s_inverse.inp:E_total                                                     -2.894663581           OK (   1.03 sec)
+    he_ot_fixed_s_inverse.inp:N_special_kpoints                                                      4           OK
+    he_ot_fixed_strict.inp:E_total                                                        -2.894663581           OK (   1.71 sec)
+    he_ot_fixed_strict.inp:N_special_kpoints                                                         4           OK
+    he_ot_fixed_strict_full_all.inp:E_total                                               -2.894663581           OK (   1.50 sec)
+    he_ot_fixed_strict_full_all.inp:N_special_kpoints                                                4           OK
+    he_ot_fixed_strict_lbfgs.inp:E_total                                                  -2.894663581           OK (   1.52 sec)
+    he_ot_fixed_strict_lbfgs.inp:N_special_kpoints                                                   4           OK
+    he_ot_lbfgs_retry.inp                                                                 -2.896729144           OK (   1.97 sec)
+    he_ot_fixed_diis.inp:E_total                                                          -2.894663581           OK (   1.00 sec)
+    he_ot_fixed_diis.inp:N_special_kpoints                                                           4           OK
+    he_ot_fixed_diis_rotation.inp:E_total                                                 -2.894663581           OK (   1.18 sec)
+    he_ot_fixed_diis_rotation.inp:N_special_kpoints                                                  4           OK
+    he_ot_fixed_lbfgs_rotation.inp:E_total                                                -2.894663581           OK (   0.96 sec)
+    he_ot_fixed_lbfgs_rotation.inp:N_special_kpoints                                                 4           OK
+    he_ot_fixed_full_all_rotation.inp:E_total                                             -2.894663581           OK (   1.13 sec)
+    he_ot_fixed_full_all_rotation.inp:N_special_kpoints                                              4           OK
+    li_ot_fixed_uks.inp:E_total                                                           -7.304793045           OK (   1.21 sec)
+    li_ot_fixed_uks.inp:N_special_kpoints                                                            1           OK
+    li_ot_fixed_uks_diis.inp:E_total                                                      -7.304793044           OK (   1.14 sec)
+    li_ot_fixed_uks_diis.inp:N_special_kpoints                                                       1           OK
+    li_ot_fixed_uks_full_all.inp:E_total                                                  -7.304793045           OK (   1.19 sec)
+    li_ot_fixed_uks_full_all.inp:N_special_kpoints                                                   1           OK
+    li_ot_fixed_uks_lbfgs_rotation.inp:E_total                                             -7.30479343           OK (   1.16 sec)
+    li_ot_fixed_uks_lbfgs_rotation.inp:N_special_kpoints                                             1           OK
+    li_ot_fixed_uks_strict_diis.inp:E_total                                               -7.304793044           OK (   1.38 sec)
+    li_ot_fixed_uks_strict_diis.inp:N_special_kpoints                                                1           OK
+    li_ot_fixed_uks_strict_restart.inp:E_total                                            -7.304793044           OK (   1.13 sec)
+    li_ot_fixed_uks_strict_restart.inp:N_special_kpoints                                             1           OK
+    li_ot_fixed_uks_restart.inp:E_total                                                   -7.304793044           OK (   0.89 sec)
+    li_ot_fixed_uks_restart.inp:N_special_kpoints                                                    1           OK
+    lih_ot_fixed_force_stress.inp:E_total                                                 -7.887175454           OK (   6.43 sec)
+    lih_ot_fixed_force_stress.inp:M072                                                     0.125935756           OK
+    lih_ot_fixed_force_stress.inp:M031                                                    -12760.26327           OK
+    lih_ot_fixed_force_stress.inp:N_special_kpoints                                                  1           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-4 (12 of 41) done in 27.49 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace-gamma
+    01_RIRS_G0W0_PBE_2D_Gamma_H2_GAPW.inp                                                       19.019           OK (   8.37 sec)
+    02_RIRS_EVGW0_PBE_2D_Gamma_H2_UKS.inp                                                       19.279           OK (  13.43 sec)
+    03_RIRS_G0W0_PBE_2D_Gamma_H2_bilayer_boundary.inp                                           18.617           OK (  15.00 sec)
+    04_RIRS_G0W0_PBE_2D_Gamma_H2_GPW_AUTO_RI.inp:Auto_RI_Size                                       32           OK (   8.79 sec)
+    04_RIRS_G0W0_PBE_2D_Gamma_H2_GPW_AUTO_RI.inp:E_G0W0_direct_gap                              19.353           OK
+    05_RIRS_G0W0_PBE_3D_Gamma_CH4_AUTO_RI.inp:Auto_RI_Size                                          30           OK (   5.52 sec)
+    05_RIRS_G0W0_PBE_3D_Gamma_CH4_AUTO_RI.inp:E_G0W0_direct_gap                                 34.278           OK
+    06_RIRS_G0W0_PBE_1D_Gamma_H2_GPW_AUTO_RI.inp:Auto_RI_Size                                       24           OK (  10.60 sec)
+    06_RIRS_G0W0_PBE_1D_Gamma_H2_GPW_AUTO_RI.inp:E_G0W0_direct_gap                              21.619           OK
+    07_RIRS_EVGW0_PBE_2D_Gamma_H2_UKS_AUTO_RI.inp:Auto_RI_Size                                      32           OK (  15.57 sec)
+    07_RIRS_EVGW0_PBE_2D_Gamma_H2_UKS_AUTO_RI.inp:E_evGW0_direct_gap                            19.379           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace-gamma (13 of 41) done in 77.28 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-1
+    c_1.inp                                                                                -45.1038466           OK (   7.60 sec)
+    c_2.inp                                                                               -45.68042106           OK (   7.68 sec)
+    c_3.inp                                                                               -45.66762356           OK (   7.99 sec)
+    c_4.inp                                                                               -45.66762356           OK (   9.88 sec)
+    c_5.inp                                                                               -46.02680479           OK (   5.05 sec)
+    c_6.inp                                                                               -46.02680479           OK (   4.77 sec)
+    c_gapw.inp                                                                            -302.0626067           OK (   7.17 sec)
+    c_gapwxc.inp                                                                          -45.66746893           OK (   6.43 sec)
+    cn_1.inp                                                                              -49.26750517           OK (  22.66 sec)
+    c_dos.inp                                                                             -45.65703654           OK (   9.42 sec)
+    h_sym_red.inp                                                                         -4.349166469           OK (   3.28 sec)
+    h_sym_red_restart.inp                                                                 -4.349166473           OK (   1.35 sec)
+    h_noncanonical_kpsym.inp:E_total                                                      -4.349166469           OK (  10.22 sec)
+    h_noncanonical_kpsym.inp:N_special_kpoints                                                       4           OK
+    h_auto_noncanonical_kpsym.inp:E_total                                                 -4.349166469           OK (  10.03 sec)
+    h_auto_noncanonical_kpsym.inp:N_special_kpoints                                                  4           OK
+    h_canonical_kpsym.inp:E_total                                                         -4.349166469           OK (   3.59 sec)
+    h_canonical_kpsym.inp:N_special_kpoints                                                          2           OK
+    h_canonical_cart_kpsym.inp:E_total                                                    -4.349166469           OK (   3.76 sec)
+    h_canonical_cart_kpsym.inp:N_special_kpoints                                                     2           OK
+    h_inv_red.inp                                                                         -4.349166469           OK (   3.36 sec)
+    h_ortho_sym_red.inp                                                                   -2.735922383           OK (   2.13 sec)
+    h_mono_sym_red.inp                                                                    -3.151397113           OK (   2.03 sec)
+    h_hex_c3_gamma_k290.inp:E_total                                                       -9.298409411           OK (   5.29 sec)
+    h_hex_c3_gamma_k290.inp:N_special_kpoints                                                        8           OK
+    h_tetra_c4_sym_red.inp                                                                -3.951135019           OK (   1.18 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-1 (14 of 41) done in 134.88 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-soc-kp
+    01_PBE_HI_soc_forces_stress.inp:M011                                                  -12.02831473           OK (  19.67 sec)
+    01_PBE_HI_soc_forces_stress.inp:FIST_atom_1_force_x                                  -0.0122932572           OK
+    01_PBE_HI_soc_forces_stress.inp:M031                                                   9420.949367           OK
+    02_PBE_HI_soc_debug_forces_stress.inp                                                            -           OK (  14.85 sec)
+    03_PBE_HI_soc_cell_opt.inp                                                            -12.03244448           OK (   8.52 sec)
+    04_PBE_HI_soc_self_consistent_forces_stress.inp:M011                                  -12.02831183           OK (  12.38 sec)
+    04_PBE_HI_soc_self_consistent_forces_stress.inp:FIST_atom_1_force_x                  -0.0122852639           OK
+    04_PBE_HI_soc_self_consistent_forces_stress.inp:M031                                   9417.594443           OK
+    05_PBE_AuH_soc_forces_stress.inp:M011                                                 -33.77520312           OK (  15.95 sec)
+    05_PBE_AuH_soc_forces_stress.inp:SOC_spin_orbit_coupling_energy                     -0.00229634683           OK
+    05_PBE_AuH_soc_forces_stress.inp:FIST_atom_1_force_x                                 -0.0239983321           OK
+    05_PBE_AuH_soc_forces_stress.inp:M031                                                 -21972.73662           OK
+    06_PBE_HI_plus_u_lowdin.inp:M011                                                      -12.00994194           OK (   5.68 sec)
+    06_PBE_HI_plus_u_lowdin.inp:SOC_spin_orbit_coupling_energy                         -0.001030405244           OK
+    06_PBE_HI_plus_u_lowdin.inp:DEBUG_force_sum                                               3.67e-06           OK
+    06_PBE_HI_plus_u_lowdin.inp:DEBUG_stress_sum                                            6.2452e-07           OK
+    08_PBE_HI_plus_u_mulliken.inp:M011                                                    -12.01000898           OK (   9.16 sec)
+    08_PBE_HI_plus_u_mulliken.inp:SOC_spin_orbit_coupling_energy                        -0.00101341955           OK
+    08_PBE_HI_plus_u_mulliken.inp:DEBUG_force_sum                                             3.66e-06           OK
+    08_PBE_HI_plus_u_mulliken.inp:DEBUG_stress_sum                                          7.3948e-08           OK
+    09_PBE_HI_gapw_debug_forces_stress.inp:M011                                           -12.03032774           OK (  14.15 sec)
+    09_PBE_HI_gapw_debug_forces_stress.inp:SOC_spin_orbit_coupling_energy              -0.001576592213           OK
+    09_PBE_HI_gapw_debug_forces_stress.inp:DEBUG_force_sum                                     3.3e-07           OK
+    09_PBE_HI_gapw_debug_forces_stress.inp:DEBUG_stress_sum                               1.290989e-06           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:M011                                    -12.01124506           OK (  21.70 sec)
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:TextPresent                                        -           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:TextPresent                                        -           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:TextPresent                                        -           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:SOC_spinor_cube_m_x_integral                 0.49842           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:SOC_spinor_cube_m_y_integral                 0.86329           OK
+    10_PBE_HI_soc_self_consistent_bands_cubes.inp:SOC_spinor_band_spin_x                      -0.67922           OK
+    11_PBE_Pb_soc_smear_forces_stress.inp:M011                                             -7.04893361           OK (   7.16 sec)
+    11_PBE_Pb_soc_smear_forces_stress.inp:SOC_spin_orbit_coupling_energy                -0.02408894446           OK
+    11_PBE_Pb_soc_smear_forces_stress.inp:FIST_atom_1_force_x                            0.00956188935           OK
+    11_PBE_Pb_soc_smear_forces_stress.inp:M031                                             518066.9397           OK
+    12_PBE_vdW-DF_HI_soc_forces_stress.inp:M011                                           -11.96018794           OK (   6.29 sec)
+    12_PBE_vdW-DF_HI_soc_forces_stress.inp:FIST_atom_1_force_x                           -0.0259390891           OK
+    12_PBE_vdW-DF_HI_soc_forces_stress.inp:M031                                            2920.180806           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-soc-kp (15 of 41) done in 135.51 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/xTB/regtest-3
+    NdF3.inp                                                                               -16.3090402           OK (   1.15 sec)
+    h2o_rtp.inp                                                                           -5.765354173           OK (   1.42 sec)
+    h2o_emd.inp                                                                           -5.765148369           OK (   1.87 sec)
+    si8_wan.inp                                                                           -14.35784361           OK (   1.46 sec)
+    si_kp.inp                                                                             -14.68369076           OK (   3.16 sec)
+    tmol.inp                                                                              -41.90845661           OK (   1.62 sec)
+    ch2o.inp                                                                              -7.844565703           OK (   1.16 sec)
+    ch2o_otdiag_smear.inp                                                                 -7.844565703           OK (   2.52 sec)
+    ch2o_print.inp                                                                        -7.844565703           OK (   1.01 sec)
+    ch2o_cube.inp                                                                         -7.844565703           OK (   1.94 sec)
+    ch2o_dens.inp                                                                         -7.844565703           OK (   1.50 sec)
+    ch2o_loc.inp                                                                          -13.55045388           OK (   1.57 sec)
+    ch2o_mos.inp                                                                          -7.844565703           OK (   1.26 sec)
+    si_print.inp                                                                          -14.68369091           OK (   1.50 sec)
+    si_band.inp                                                                           -14.68369091           OK (   1.36 sec)
+    H2O-geo-pdos.inp                                                                      -5.768724841           OK (   0.96 sec)
+    graphite-stm.inp                                                                      -7.910615939           OK (   5.41 sec)
+    si_dos.inp                                                                            -14.68369091           OK (   1.43 sec)
+    h2o_reaction_path_kinds.inp                                                           -5.429613423           OK (   0.98 sec)
+    h4_torsion_structure_data.inp                                                                   90           OK (   0.90 sec)
+    ch2o_cartesian_mos.inp:QS_number_of_molecular_orbitals                                           7           OK (   1.00 sec)
+    ch2o_cartesian_mos.inp:TextPresent                                                               -           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/xTB/regtest-3 (16 of 41) done in 35.19 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-cubic-scaling
+    Cubic_RPA_H2O_standard.inp                                                           -0.3015425079           OK (   3.41 sec)
+    Cubic_RPA_H2O_check_filtering.inp                                                     -0.301542499           OK (   4.09 sec)
+    Cubic_RPA_2x_H2_check_filtering.inp                                                   -2.119160096           OK (   2.61 sec)
+    Cubic_RPA_CH3.inp                                                                     -7.414900999           OK (   4.37 sec)
+    Cubic_RPA_H2O_standard_svd.inp                                                       -0.3015425079           OK (   3.26 sec)
+    RPA_kpoints_H2O.inp                                                                   -17.38388487           OK (   1.96 sec)
+    RPA_kpoints_H2O_kpsym.inp:M011                                                        -17.38388487           OK (   2.26 sec)
+    RPA_kpoints_H2O_kpsym.inp:N_special_kpoints                                                      2           OK
+    RPA_kpoints_H2O_batched.inp                                                            -17.3838849           OK (   4.06 sec)
+    Cubic_RPA_H2O_admm.inp                                                               -0.3015425081           OK (   4.33 sec)
+    Cubic_RPA_CH3_ri-hfx.inp                                                               -7.41477573           OK (   4.70 sec)
+    Cubic_RPA_H2O_ri-hfx.inp                                                             -0.3015425079           OK (   3.55 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-cubic-scaling (17 of 41) done in 38.60 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-5
+    Al-kpoint-dav-smear.inp                                                               -8.159987271           OK (   2.33 sec)
+    Al-kpoint-dav-smear-adapt.inp                                                         -8.159987272           OK (   3.32 sec)
+    Al-kpoint-dav-smear-auto.inp                                                          -8.173546887           OK (   3.21 sec)
+    he_dav.inp:E_total                                                                    -2.894663581           OK (   1.35 sec)
+    he_dav.inp:N_special_kpoints                                                                     4           OK
+    he_dav_full_all.inp:E_total                                                           -2.894663581           OK (   1.10 sec)
+    he_dav_full_all.inp:N_special_kpoints                                                            4           OK
+    he_dav_s_inverse.inp:E_total                                                          -2.894663581           OK (   1.32 sec)
+    he_dav_s_inverse.inp:N_special_kpoints                                                           4           OK
+    he_dav_single_inverse.inp:E_total                                                     -2.894663581           OK (   1.02 sec)
+    he_dav_single_inverse.inp:N_special_kpoints                                                      4           OK
+    he_dav_geo_opt.inp:E_total                                                            -2.894663581           OK (   1.60 sec)
+    he_dav_geo_opt.inp:N_special_kpoints                                                             4           OK
+    he_dav_geo_opt_aspc.inp:E_total                                                       -2.894663581           OK (   1.53 sec)
+    he_dav_geo_opt_aspc.inp:N_special_kpoints                                                        4           OK
+    he_dav_restart.inp                                                                    -2.894663581           OK (   0.84 sec)
+    he_dav_none.inp:E_total                                                               -2.894663581           OK (   1.15 sec)
+    he_dav_none.inp:N_special_kpoints                                                                4           OK
+    li_dav_uks.inp:E_total                                                                -7.304793044           OK (   2.65 sec)
+    li_dav_uks.inp:N_special_kpoints                                                                 1           OK
+    he_lan.inp:E_total                                                                    -2.894663581           OK (   1.45 sec)
+    he_lan.inp:N_special_kpoints                                                                     4           OK
+    he_lan_adapt.inp:E_total                                                              -2.894663581           OK (   1.23 sec)
+    he_lan_adapt.inp:N_special_kpoints                                                               4           OK
+    h2_lan_minbasis.inp                                                                     -1.1282319           OK (   2.08 sec)
+    Al-kpoint-lan-smear.inp                                                               -8.159987272           OK (   3.85 sec)
+    Al-kpoint-lan-smear-auto.inp                                                          -8.173546887           OK (   3.09 sec)
+    Al-kpoint-lan-smear-block4.inp                                                        -8.159987272           OK (   2.93 sec)
+    Al-kpoint-lan-smear-global.inp                                                        -8.159987272           OK (   2.85 sec)
+    Al-kpoint-lan-smear-deep.inp                                                          -8.159987272           OK (   3.30 sec)
+    Al-kpoint-lan-smear-pgs2.inp                                                          -8.159987272           OK (   3.79 sec)
+    he_lan_uneven.inp                                                                     -2.896729165           OK (   1.29 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-5 (18 of 41) done in 47.26 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace
+    01_RIRS_G0W0_PBE_H2O.inp:RIRS_Grid                                                             608           OK (   5.98 sec)
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_HOMO                                               -6.139           OK
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_LUMO                                               17.286           OK
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_gap                                                23.425           OK
+    02_RIRS_G0W0_PBE0_H2O.inp                                                                   23.901           OK (   4.72 sec)
+    03_RIRS_G0W0_PBE0_O2.inp:RIRS_Grid                                                             672           OK (   6.52 sec)
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_HOMO                                               -6.674           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_LUMO                                               10.703           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_gap                                                17.377           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_alpha_gap                                          28.605           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_beta_gap                                           21.627           OK
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_HOMO                                           -6.368           OK (   4.64 sec)
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_LUMO                                           16.503           OK
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_gap                                            22.871           OK
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_HOMO                                       -6.078           OK (   5.83 sec)
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_LUMO                                        17.01           OK
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_gap                                        23.089           OK
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_HOMO                                       -5.889           OK (   4.81 sec)
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_LUMO                                       17.335           OK
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_gap                                        23.223           OK
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_HOMO                                         -6.781           OK (   5.16 sec)
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_LUMO                                         16.706           OK
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_gap                                          23.487           OK
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_HOMO                                             -6.716           OK (   6.86 sec)
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_LUMO                                             10.704           OK
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_gap                                              17.419           OK
+    09_RIRS_G0W0_PBE_Gamma_H2O.inp                                                              22.529           OK (   9.81 sec)
+    10_RIRS_G0W0_PBE_2D_Gamma_H2_GPW.inp                                                        19.218           OK (   8.82 sec)
+    11_RIRS_EVGW0_PBE_Gamma_H2O.inp                                                              22.92           OK (  10.22 sec)
+    12_RIRS_G0W0_PBE_Gamma_CH4.inp                                                              34.045           OK (   7.39 sec)
+    auto-ri-size-H2O.inp:Auto_RI_Size                                                               14           OK (   3.92 sec)
+    auto-ri-size-H2O.inp:RIRS_Grid                                                                  42           OK
+    auto-ri-size-H2O.inp:E_molecule_G0W0_gap                                                    24.111           OK
+    rirs-grid-cholesky-H2O.inp:RIRS_Grid                                                            14           OK (   3.75 sec)
+    rirs-grid-cholesky-H2O.inp:RIRS_Grid_Optimization_Error                                     0.0049           OK
+    rirs-grid-optimization-ratio-H2O.inp:RIRS_Grid                                                  24           OK (   3.99 sec)
+    rirs-grid-optimization-ratio-H2O.inp:RIRS_Grid_Optimization_Error                          0.00083           OK
+    rirs-grid-rank-saturation-maximin-H2O.inp                                                      280           OK (   3.69 sec)
+    15_RIRS_G0W0_PBE0_ADMM_H2O.inp:E_molecule_G0W0_HOMO                                         -6.779           OK (   6.96 sec)
+    15_RIRS_G0W0_PBE0_ADMM_H2O.inp:E_molecule_G0W0_gap                                          23.419           OK
+    16_RIRS_G0W0_PBE0_O2_SMEAR.inp:E_molecule_G0W0_gap                                          17.376           OK (   5.61 sec)
+    16_RIRS_G0W0_PBE0_O2_SMEAR.inp:E_molecule_G0W0_beta_gap                                     21.627           OK
+    17_RIRS_G0W0_PBE_H2O_NEAR_DEPENDENT_RI.inp:E_molecule_G0W0_HOMO                             -6.139           OK (   4.15 sec)
+    17_RIRS_G0W0_PBE_H2O_NEAR_DEPENDENT_RI.inp:E_molecule_G0W0_gap                              23.425           OK
+    18_RIRS_G0W0_PBE_O2_SMEAR_MULTIPLICITY_1.inp                                                17.037           OK (   3.83 sec)
+    19_RIRS_G0W0_PBE_1D_Gamma_H2_GPW.inp                                                        23.838           OK (  17.61 sec)
+    20_RIRS_G0W0_PBE_2D_Gamma_H2_GPW_YZ.inp                                                     19.218           OK (   8.70 sec)
+    21_RIRS_G0W0_PBE_Ne_one_fit_frequency.inp                                                   28.404           OK (   6.21 sec)
+    22_RIRS_EVGW0_PBE_1D_Gamma_SeH_SOC.inp:E_SCF_SOC_gap                                          0.31           OK (   3.50 sec)
+    22_RIRS_EVGW0_PBE_1D_Gamma_SeH_SOC.inp:E_G0W0_SOC_gap                                        4.922           OK
+    22_RIRS_EVGW0_PBE_1D_Gamma_SeH_SOC.inp:E_evGW0_SOC_gap                                       5.379           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-gw-realspace (19 of 41) done in 152.68 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/DFTB/regtest-scc-1-1
+    ch2o-1.inp                                                                            -5.762509627           OK (   3.49 sec)
+    ch2o-2.inp                                                                            -5.750873689           OK (   0.85 sec)
+    ch2o-p.inp                                                                            -5.750873918           OK (   0.91 sec)
+    h2o-1.inp                                                                             -130.5570121           OK (   1.95 sec)
+    h2o.inp                                                                               -130.4137813           OK (   1.47 sec)
+    h2o_emd.inp                                                                           -4.065227548           OK (   2.03 sec)
+    h2o_rtp.inp                                                                           -4.065528557           OK (   1.31 sec)
+    c2h2_emd_mix.inp                                                                      -3.915844418           OK (   2.99 sec)
+    h2o-atprop1.inp                                                                        -130.777664           OK (   4.17 sec)
+    h2o-atprop2.inp                                                                       -131.6809933           OK (   4.28 sec)
+    h2o-atprop3.inp                                                                       -131.3346565           OK (   4.79 sec)
+    c_kp2.inp                                                                             -13.76786046           OK (   1.93 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/DFTB/regtest-scc-1-1 (20 of 41) done in 30.17 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-topology
+    helium.inp                                                                                       -           OK (   1.80 sec)
+    helium-chern.inp                                                                                 -           OK (   1.38 sec)
+    neon-soc.inp                                                                                     -           OK (   2.25 sec)
+    helium-nnkp.inp                                                                        3.141592654           OK (   1.51 sec)
+    neon-tqc.inp:TQC_PARITY_INDEX                                                                    -           OK (   2.57 sec)
+    neon-tqc.inp:TextPresent                                                                         -           OK
+    neon-tqc.inp:TQC_INVERSION_Z4                                                                    -           OK
+    neon-tqc-plane.inp:TQC_PARITY_INDEX                                                              -           OK (   1.91 sec)
+    neon-tqc-plane.inp:TextPresent                                                                   -           OK
+    stanene-tqc.inp                                                                                  1           OK (  13.48 sec)
+    helium-nnkp-beta.inp                                                                   3.141592654           OK (   1.93 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-topology (21 of 41) done in 26.83 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-spectral-localizer
+    h2-gpw.inp:LOCALIZER_CHERN                                                                       -           OK (   1.82 sec)
+    h2-gpw.inp:LOCALIZER_GAP                                                            0.004328876295           OK
+    h2-all-electron.inp:LOCALIZER_CHERN                                                              -           OK (   2.00 sec)
+    h2-all-electron.inp:LOCALIZER_GAP                                                   0.003061860328           OK
+    h2-unresolved.inp                                                                                -           OK (   2.23 sec)
+    bismuth-soc.inp:LOCALIZER_Z2                                                                     -           OK (   4.36 sec)
+    bismuth-soc.inp:LOCALIZER_GAP                                                        0.06811012999           OK
+    periodic-yz-gapw.inp:LOCALIZER_Z2                                                                -           OK (   1.71 sec)
+    periodic-yz-gapw.inp:LOCALIZER_GAP                                                   0.06652840476           OK
+    torus-kpoints.inp:LOCALIZER_Z2                                                                   -           OK (   4.13 sec)
+    torus-kpoints.inp:LOCALIZER_GAP                                                       0.3809372632           OK
+    torus-reduced.inp:LOCALIZER_Z2                                                                   -           OK (   1.76 sec)
+    torus-reduced.inp:LOCALIZER_GAP                                                       0.3809372632           OK
+    stanene-soc.inp:LOCALIZER_Z2                                                                     -           OK (  23.09 sec)
+    stanene-soc.inp:LOCALIZER_GAP                                                       0.000966414372           OK
+    stanene-flattened.inp:LOCALIZER_Z2                                                               -           OK (   2.30 sec)
+    stanene-flattened.inp:LOCALIZER_GAP                                                   0.5946481853           OK
+    h2-flattened-gpw.inp:LOCALIZER_CHERN                                                             -           OK (   4.62 sec)
+    h2-flattened-gpw.inp:LOCALIZER_GAP                                                    0.8334471662           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-spectral-localizer (22 of 41) done in 48.03 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-6
+    h_fcc_wannier90_scf_mp.inp:E_total                                                    -4.345243884           OK (   4.35 sec)
+    h_fcc_wannier90_scf_mp.inp:N_special_kpoints                                                     1           OK
+    h_fcc_wannier90_scf_mp.inp:WANNIER90_SCF_MO_REUSE                                                -           OK
+    h_fcc_wannier90_scf_mp.inp:TextPresent                                                           -           OK
+    h_fcc_wannier90_scf_mp_bloch.inp:E_total                                              -4.345243884           OK (   4.49 sec)
+    h_fcc_wannier90_scf_mp_bloch.inp:N_special_kpoints                                               1           OK
+    h_fcc_wannier90_scf_mp_bloch.inp:WANNIER90_SCF_MO_REUSE                                          -           OK
+    h_fcc_wannier90_scf_mp_bloch.inp:TextPresent                                                     -           OK
+    h_fcc_wannier90_scf_mp_bloch.inp:TextPresent                                                     -           OK
+    h_fcc_wannier90_scf_mp_bloch.inp:TextPresent                                                     -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:E_total                                   -4.309643107           OK (   8.90 sec)
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:N_special_kpoints                                    4           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:WANNIER90_SCF_MO_REUSE                               -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:TextPresent                                          -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:TextPresent                                          -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:TextPresent                                          -           OK
+    h_fcc_wannier90_scf_mp_4_bloch_validate.inp:TextPresent                                          -           OK
+    h_fcc_wannier90_scf_inv.inp                                                           -4.345243884           OK (   4.43 sec)
+    h_fcc_wannier90_scf_full.inp                                                          -4.345243884           OK (   4.30 sec)
+    h_fcc_general_wannier90_scf_full.inp                                                  -4.345243884           OK (   4.18 sec)
+    h_fcc_general_wannier90_k290.inp:E_total                                              -4.345243884           OK (   4.28 sec)
+    h_fcc_general_wannier90_k290.inp:N_special_kpoints                                               1           OK
+    h_fcc_general_wannier90_k290.inp:WANNIER90_SCF_MO_REUSE                                          -           OK
+    h_fcc_general_wannier90_k290.inp:TextPresent                                                     -           OK
+    h_fcc_macdonald_wannier90_k290.inp:E_total                                            -4.345243884           OK (   5.18 sec)
+    h_fcc_macdonald_wannier90_k290.inp:N_special_kpoints                                             1           OK
+    h_fcc_macdonald_wannier90_k290.inp:WANNIER90_SCF_MO_REUSE                                        -           OK
+    h_fcc_macdonald_wannier90_k290.inp:TextPresent                                                   -           OK
+    he_sc_wannier90_scf_sym.inp:E_total                                                   -2.951457067           OK (   1.32 sec)
+    he_sc_wannier90_scf_sym.inp:N_special_kpoints                                                    1           OK
+    he_sc_wannier90_scf_sym.inp:WANNIER90_SCF_MO_REUSE                                               -           OK
+    he_sc_wannier90_scf_bloch.inp:E_total                                                 -2.951457067           OK (   1.81 sec)
+    he_sc_wannier90_scf_bloch.inp:N_special_kpoints                                                  1           OK
+    he_sc_wannier90_scf_bloch.inp:WANNIER90_SCF_MO_REUSE                                             -           OK
+    he_sc_wannier90_scf_bloch.inp:TextPresent                                                        -           OK
+    he_sc_wannier90_scf_bloch.inp:TextPresent                                                        -           OK
+    he_sc_wannier90_scf_validate.inp:E_total                                              -2.951457067           OK (   1.37 sec)
+    he_sc_wannier90_scf_validate.inp:N_special_kpoints                                               1           OK
+    he_sc_wannier90_scf_validate.inp:WANNIER90_SCF_MO_REUSE                                          -           OK
+    he_sc_wannier90_scf_validate.inp:TextPresent                                                     -           OK
+    he2_sc_wannier90_scf_sym_2band.inp:E_total                                            -5.784783251           OK (   4.87 sec)
+    he2_sc_wannier90_scf_sym_2band.inp:N_special_kpoints                                             1           OK
+    he2_sc_wannier90_scf_sym_2band.inp:WANNIER90_SCF_MO_REUSE                                        -           OK
+    he2_sc_wannier90_scf_bloch.inp:E_total                                                -5.784783251           OK (   2.19 sec)
+    he2_sc_wannier90_scf_bloch.inp:N_special_kpoints                                                 1           OK
+    he2_sc_wannier90_scf_bloch.inp:WANNIER90_SCF_MO_REUSE                                            -           OK
+    he2_sc_wannier90_scf_bloch.inp:TextPresent                                                       -           OK
+    he2_sc_wannier90_scf_bloch.inp:TextPresent                                                       -           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-6 (23 of 41) done in 51.66 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/DFTB/regtest-scc-1-5
+    c_gamma_ls.inp                                                                        -13.37701309           OK (   1.02 sec)
+    c_kp1_kpsym_debug_stress.inp:E_total                                                  -13.76936385           OK (   2.86 sec)
+    c_kp1_kpsym_debug_stress.inp:N_special_kpoints                                                   4           OK
+    c_kp1_kpsym_debug_stress.inp:M042                                                      5.79939e-07           OK
+    zns_kp2_kpsym.inp:E_total                                                             -27.54559978           OK (   1.71 sec)
+    zns_kp2_kpsym.inp:N_special_kpoints                                                              4           OK
+    zns_kp2_stress.inp:E_total                                                            -27.54559978           OK (  13.55 sec)
+    zns_kp2_stress.inp:N_special_kpoints                                                             4           OK
+    zns_kp2_stress.inp:M042                                                                2.20496e-07           OK
+    dftb_h2o_x_direct_kp_debug.inp:DEBUG_stress_sum                                           4.32e-10           OK (   1.59 sec)
+    dftb_h2o_x_direct_kp_debug.inp:DEBUG_periodic_stress_sum                                   5.7e-11           OK
+    dftb_h2o_x_direct_kp_debug.inp:DEBUG_force_sum                                                   -           OK
+    dftb_h2o_x_direct_kp_debug.inp:N_special_kpoints                                                 1           OK
+    dftb_h2o_yz_direct_kp_debug.inp:DEBUG_stress_sum                                         1.663e-09           OK (   1.31 sec)
+    dftb_h2o_yz_direct_kp_debug.inp:DEBUG_periodic_stress_sum                                 1.98e-10           OK
+    dftb_h2o_yz_direct_kp_debug.inp:DEBUG_force_sum                                                  -           OK
+    dftb_h2o_yz_direct_kp_debug.inp:N_special_kpoints                                                2           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/DFTB/regtest-scc-1-5 (24 of 41) done in 22.04 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-trexio
+    diamond_kp_rks.inp                                                                               -           OK (   6.57 sec)
+    diamond_kp_sym_full.inp                                                                          -           OK (   6.94 sec)
+    h2o_pbc_uks_cart.inp                                                                             -           OK (   3.13 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-trexio (25 of 41) done in 16.64 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-1
+    H28.inp                                                                                          -           OK (   7.04 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-1 (26 of 41) done in 7.04 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-casino
+    h2_gapw_casino.inp                                                                    -1.145605561           OK (   1.31 sec)
+    h2_periodic_kpoints_sym_casino.inp                                                    -1.146969144           OK (   3.74 sec)
+    h_uks_casino.inp                                                                     -0.4748566203           OK (   1.22 sec)
+    h2_ecp_casino.inp                                                                     -1.163309061           OK (   1.47 sec)
+    h2_gth_casino.inp                                                                     -1.154929983           OK (   1.10 sec)
+    h2_ghost_casino.inp                                                                   -1.165582365           OK (   1.40 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-casino (27 of 41) done in 10.25 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-xtb-1
+    H28_k.inp                                                                             -13.31994077           OK (   2.28 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-xtb-1 (28 of 41) done in 2.28 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-moments-kpoints
+    C2_pbe_scf_kp.inp                                                                            0.544           OK (  13.73 sec)
+    C2_pbe_moment_kp.inp                                                                         0.344           OK (   4.89 sec)
+    C2_pbe_moment_kpset.inp                                                                       7100           OK (   4.09 sec)
+    CrSBr_open_shell.inp                                                                        0.0298           OK (   4.75 sec)
+    BiSb_soc_moment_kpset.inp:Dipole_SOC_file                                                      1.7           OK (   7.91 sec)
+    BiSb_soc_moment_kpset.inp:BC_SOC_file                                                        -48.1           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-moments-kpoints (29 of 41) done in 35.38 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-trexio-2
+    Ne_ecp_rks_cartesian.inp                                                                         -           OK (   1.59 sec)
+    Ne_ecp_rks_filename.inp                                                                          -           OK (   1.40 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-trexio-2 (30 of 41) done in 3.00 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-ri-laplace-mp2-cubic
+    H2O.inp                                                                               -17.04902359           OK (   1.98 sec)
+    CH3.inp                                                                               -7.309205356           OK (   2.56 sec)
+    CH3_svd.inp                                                                           -7.309205356           OK (   2.05 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-ri-laplace-mp2-cubic (31 of 41) done in 6.59 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-realspace-kp
+    01_RIRS_RPA_PBE_periodic_H2.inp:E_RIRS_RPA_EXX                                       -0.8338922021           OK (   2.69 sec)
+    01_RIRS_RPA_PBE_periodic_H2.inp:E_RIRS_RPA_correlation                               -0.0472994147           OK
+    01_RIRS_RPA_PBE_periodic_H2.inp:M011                                                 -0.9385828016           OK
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:E_RIRS_RPA_EXX                                 -0.8336867269           OK (   4.01 sec)
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:E_RIRS_RPA_correlation                         -0.0471529206           OK
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:M011                                           -0.9382334024           OK
+    03_RIRS_RPA_PBE_periodic_H2_all_electron.inp:E_RIRS_RPA_EXX                          -0.6503690215           OK (   3.85 sec)
+    03_RIRS_RPA_PBE_periodic_H2_all_electron.inp:E_RIRS_RPA_correlation                  -0.0661220183           OK
+    04_RIRS_RPA_PBE_He_AUTO_RI_multiplet.inp:E_RIRS_RPA_EXX                               -1.063403761           OK (   1.22 sec)
+    04_RIRS_RPA_PBE_He_AUTO_RI_multiplet.inp:E_RIRS_RPA_correlation                      -0.0374838321           OK
+    05_RIRS_RPA_PBE_H_finite_temperature.inp:E_RIRS_RPA_EXX                              -0.2727046865           OK (   1.50 sec)
+    05_RIRS_RPA_PBE_H_finite_temperature.inp:E_RIRS_RPA_correlation                      -0.1049833863           OK
+    06_RIRS_RPA_PBE_periodic_H2_write_restart.inp:RPA_minimax_E_GAP                        0.371895732           OK (   3.92 sec)
+    06_RIRS_RPA_PBE_periodic_H2_write_restart.inp:E_RIRS_RPA_correlation                  -0.068208731           OK
+    07_RIRS_RPA_PBE_periodic_H2_read_restart.inp:RPA_minimax_E_GAP_first                   0.371895732           OK (   3.97 sec)
+    07_RIRS_RPA_PBE_periodic_H2_read_restart.inp:E_RIRS_RPA_correlation_first            -0.0472172977           OK
+    08_RIRS_RPA_PBE_H_finite_temperature_odd_k.inp:E_RIRS_RPA_EXX                        -0.2690932129           OK (   1.29 sec)
+    08_RIRS_RPA_PBE_H_finite_temperature_odd_k.inp:E_RIRS_RPA_correlation                -0.0956690272           OK
+    09_RIRS_RPA_PBE_periodic_H2_restart_larger_cell.inp:E_RIRS_RPA_EXX                   -0.8342322096           OK (   2.73 sec)
+    09_RIRS_RPA_PBE_periodic_H2_restart_larger_cell.inp:E_RIRS_RPA_correlation           -0.0472981376           OK
+    10_RIRS_RPA_PBE_slab_H2_even_k.inp:E_RIRS_RPA_EXX                                    -0.8323791408           OK (  13.25 sec)
+    10_RIRS_RPA_PBE_slab_H2_even_k.inp:E_RIRS_RPA_correlation                            -0.0477147483           OK
+    10_RIRS_RPA_PBE_slab_H2_even_k.inp:M011                                              -0.9379827238           OK
+    11_RIRS_RPA_PBE_LiH_frozen_core.inp:E_RIRS_RPA_EXX                                    -2.371271114           OK (   9.15 sec)
+    11_RIRS_RPA_PBE_LiH_frozen_core.inp:E_RIRS_RPA_correlation                           -0.0556768071           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-rpa-realspace-kp (32 of 41) done in 47.57 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-2
+    Ar_1.inp                                                                                         -           OK (  10.94 sec)
+    Ar_2.inp                                                                              -1054.836247           OK (   1.32 sec)
+    Ar_3.inp                                                                              -1055.303716           OK (   1.91 sec)
+    Al_1_4.inp                                                                            -8.279315966           OK (  14.61 sec)
+    Al_1_4_mp.inp                                                                          -8.27878773           OK (  12.68 sec)
+    Al_1_4_mv.inp                                                                         -8.279161634           OK (  12.87 sec)
+    H_sym.inp                                                                                        -           OK (   2.78 sec)
+    cc1.inp                                                                                -45.6476139           OK (  15.84 sec)
+    cc2.inp                                                                                -46.0362557           OK (  15.10 sec)
+    C_bs.inp                                                                               -11.3448794           OK (   6.37 sec)
+    C_band1.inp                                                                           -45.08915811           OK (   7.76 sec)
+    C_band2.inp                                                                           -45.08915811           OK (   6.56 sec)
+    C_band3.inp                                                                           -45.08903831           OK (  10.06 sec)
+    ccn1.inp                                                                                   12.8455           OK (   6.81 sec)
+    ccn2.inp                                                                                   12.8456           OK (   8.10 sec)
+    ccn3.inp                                                                                    3.7586           OK (   5.11 sec)
+    ccn4.inp                                                                                    3.7586           OK (   4.61 sec)
+    cc2_lri.inp                                                                            -55.6372519           OK (  12.06 sec)
+    cc2_lri_kpsym.inp                                                                      -55.6372519           OK (  11.90 sec)
+    GaAs_eps_ppnl.inp                                                                     -80.92689544           OK (   7.48 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-2 (33 of 41) done in 174.89 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-2
+    H28_k.inp                                                                                        -           OK (   5.58 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-negf-2 (34 of 41) done in 5.58 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-spectral-localizer-3d
+    neon-gapw.inp:LOCALIZER_Z2                                                                       -           OK (   3.01 sec)
+    neon-gapw.inp:LOCALIZER_GAP                                                           0.2874708097           OK
+    torus-gpw.inp:LOCALIZER_Z2                                                                       -           OK (   3.72 sec)
+    torus-gpw.inp:LOCALIZER_GAP                                                           0.3770600443           OK
+    torus-flattened.inp:LOCALIZER_Z2                                                                 -           OK (   2.84 sec)
+    torus-flattened.inp:LOCALIZER_GAP                                                     0.3132238343           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-spectral-localizer-3d (35 of 41) done in 9.57 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-wannier90-projections
+    he2_hexagonal.inp:WANNIER90_SCF_MO_REUSE                                                         -           OK (  24.86 sec)
+    he2_hexagonal.inp:TextPresent                                                                    -           OK
+    he2_hexagonal.inp:WANNIER90_PROJECTION_MIN_SVALUE                                          0.49884           OK
+    he2_hexagonal_diagonalize.inp                                                              0.49884           OK (   5.74 sec)
+    he_window.inp:WANNIER90_PROJECTION_MIN_SVALUE                                              0.99997           OK (   1.27 sec)
+    he_window.inp:WANNIER90_HYBRID_CANDIDATE_COUNT                                                   8           OK
+    li_both.inp:WANNIER90_SCF_MO_REUSE                                                               -           OK (   8.53 sec)
+    li_both.inp:WANNIER90_PROJECTION_MIN_SVALUE                                                  0.994           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-wannier90-projections (36 of 41) done in 40.40 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-harris-kp
+    cc_t01.inp                                                                            -45.50449343           OK (   5.76 sec)
+    cc_t02.inp                                                                            -45.47286951           OK (   3.63 sec)
+    cc_t03.inp                                                                                       -           OK (  18.80 sec)
+    cc_t04.inp                                                                             161512.9805           OK (  20.27 sec)
+    cc_kp_01.inp                                                                          -45.08889739           OK (   5.55 sec)
+    cc_kp_02.inp                                                                          -45.50449343           OK (   1.82 sec)
+    cc_kp_03.inp                                                                          -45.47268556           OK (   4.03 sec)
+    cc_s01.inp                                                                            -45.50449343           OK (   5.17 sec)
+    cc_s02.inp                                                                            -45.47286951           OK (   2.94 sec)
+    cc_s03.inp                                                                                       -           OK (  19.39 sec)
+    cc_s04.inp                                                                             161512.9805           OK (  17.87 sec)
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-harris-kp (37 of 41) done in 105.22 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-unfold
+    si_u_fcc.inp:E_total                                                                  -31.21852724           OK (   5.97 sec)
+    si_u_fcc.inp:Unfold_band1_energy                                                       -6.77901025           OK
+    si_u_atoms2.inp:E_total                                                                -30.8421289           OK (   5.22 sec)
+    si_u_atoms2.inp:Unfold_band1_energy                                                    -6.54479603           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-unfold (38 of 41) done in 11.20 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-quadratic-pseudospectrum
+    h2-all-electron.inp:QUADRATIC_GAP                                                     0.3451165997           OK (   2.13 sec)
+    h2-all-electron.inp:QUADRATIC_ENERGY_RESIDUAL                                         0.3033399298           OK
+    neon-soc.inp                                                                          0.4007339825           OK (   1.83 sec)
+    periodic-helium.inp:QUADRATIC_GAP                                                     0.3919949261           OK (   8.85 sec)
+    periodic-helium.inp:QUADRATIC_ENERGY_RESIDUAL                                         0.3358899465           OK
+    periodic-soc.inp                                                                      0.4067344019           OK (   2.77 sec)
+    translation-gapw.inp:QUADRATIC_GAP                                                    0.4763639778           OK (   1.79 sec)
+    translation-gapw.inp:QUADRATIC_TRANSLATION_LEAKAGE                                    0.3370114163           OK
+    torus-translation-gapw.inp                                                             0.272131175           OK (   5.53 sec)
+    torus-translation-gapw-supercell.inp                                                   0.272131175           OK (  12.49 sec)
+    torus-translation-lattice.inp:QUADRATIC_GAP                                           0.4194071278           OK (  13.03 sec)
+    torus-translation-lattice.inp:QUADRATIC_TRANSLATION_IMAG                              0.8660254038           OK
+    torus-translation-lattice.inp:QUADRATIC_TRANSLATION_LEAKAGE                                      -           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-quadratic-pseudospectrum (39 of 41) done in 48.43 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-sbe
+    h2.inp:SBE_H2_OCC                                                                    7.4127786e-08           OK (   3.28 sec)
+    h2.inp:SBE_H2_CURR                                                                    0.0007180627           OK
+    graphene_kset.inp:SBE_GRAPHENE_K_OCC                                                    0.66509051           OK (  15.20 sec)
+    graphene_kset.inp:SBE_GRAPHENE_K_VAC                                                    0.33490949           OK
+    graphene_mpack.inp:SBE_GRAPHENE_OCC                                                   6.654859e-07           OK (   6.78 sec)
+    graphene_mpack.inp:SBE_GRAPHENE_CURR                                                -2.6585408e-05           OK
+    graphene_dual.inp:SBE_GRAPHENE_K_OCC                                                    0.66509051           OK (   6.07 sec)
+    graphene_dual.inp:SBE_GRAPHENE_K_VAC                                                    0.33490949           OK
+    graphene_dual.inp:SBE_GRAPHENE_OCC                                                    6.654859e-07           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-sbe (40 of 41) done in 31.32 sec
+>>> /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-hfx-ri-rs
+    01_RIRS_HF_Si_energy.inp                                                              -7.614258473           OK (   3.07 sec)
+    02_RIRS_PBE0_Si_UKS_GAPW_forces_stress.inp:M011                                       -7.827075703           OK (   9.19 sec)
+    02_RIRS_PBE0_Si_UKS_GAPW_forces_stress.inp:FIST_atom_1_force_x                       -0.0147146242           OK
+    02_RIRS_PBE0_Si_UKS_GAPW_forces_stress.inp:M031                                        347.5852481           OK
+    03_RIRS_HF_Si_force_debug.inp                                                             7.83e-06           OK (   9.58 sec)
+    04_RIRS_PBE0_Al_smearing_forces_stress.inp:M011                                       -4.045917211           OK (   9.17 sec)
+    04_RIRS_PBE0_Al_smearing_forces_stress.inp:FIST_atom_1_force_x                       -0.0118064726           OK
+    04_RIRS_PBE0_Al_smearing_forces_stress.inp:M031                                        252970.1338           OK
+    05_RIRS_HSE06_HI_soc_forces_stress.inp:M011                                           -12.00467626           OK (   5.77 sec)
+    05_RIRS_HSE06_HI_soc_forces_stress.inp:FIST_atom_1_force_x                           -0.0125154286           OK
+    05_RIRS_HSE06_HI_soc_forces_stress.inp:M031                                            14944.82385           OK
+    06_RIRS_MIX_CL_Si_forces_stress.inp:M011                                              -8.398361982           OK (   7.57 sec)
+    06_RIRS_MIX_CL_Si_forces_stress.inp:FIST_atom_1_force_x                              -0.0159347738           OK
+    06_RIRS_MIX_CL_Si_forces_stress.inp:M031                                              -93403.63492           OK
+    07_RIRS_HSE06_Si_restart_band_structure.inp:M011                                      -7.820267221           OK (   2.28 sec)
+    07_RIRS_HSE06_Si_restart_band_structure.inp:BS_band_5_energy                           10.70093994           OK
+    08_RIRS_HF_Si_numeric_dlp_forces_stress.inp:M011                                      -7.573919811           OK (   6.88 sec)
+    08_RIRS_HF_Si_numeric_dlp_forces_stress.inp:FIST_atom_1_force_x                     -0.00943951587           OK
+    08_RIRS_HF_Si_numeric_dlp_forces_stress.inp:M031                                      -168361.2025           OK
+    09_RIRS_HF_HI_soc_forces_stress.inp:M011                                              -11.72229475           OK (   4.79 sec)
+    09_RIRS_HF_HI_soc_forces_stress.inp:FIST_atom_1_force_x                               0.0158826991           OK
+    09_RIRS_HF_HI_soc_forces_stress.inp:M031                                               -5179.09314           OK
+    10_RIRS_HF_Si_rebuild_auto_ri.inp                                                     -7.582070912           OK (   4.43 sec)
+    11_RIRS_HF_He_overlap_eigenvalue.inp                                                  -2.808120619           OK (   3.06 sec)
+    13_RIRS_HF_H_chain_distant_atoms.inp                                                   -4.92430763           OK (   3.75 sec)
+    14_RIRS_HF_H_chain_distant_atoms_ADIIS.inp                                            -4.924307934           OK (   2.41 sec)
+    15_RIRS_HF_H2_Gamma.inp:M011                                                          -1.129207349           OK (   3.61 sec)
+    15_RIRS_HF_H2_Gamma.inp:Atomic_force_2_x                                              0.0542846589           OK
+    15_RIRS_HF_H2_Gamma.inp:Atomic_force_2_y                                             -0.0160360623           OK
+    15_RIRS_HF_H2_Gamma.inp:Atomic_force_2_z                                             -0.0647286552           OK
+    15_RIRS_HF_H2_Gamma.inp:M031                                                      -4.622815737e-05           OK
+    16_RIRS_HF_H2_1x1x1.inp:M011                                                          -1.129246259           OK (   3.77 sec)
+    16_RIRS_HF_H2_1x1x1.inp:Atomic_force_2_x                                              0.0542846589           OK
+    16_RIRS_HF_H2_1x1x1.inp:Atomic_force_2_y                                             -0.0160360623           OK
+    16_RIRS_HF_H2_1x1x1.inp:Atomic_force_2_z                                             -0.0647286552           OK
+    16_RIRS_HF_H2_1x1x1.inp:M031                                                      -4.622815737e-05           OK
+    17_RIRS_H2_Gamma_signed_MIX_CL.inp:M011                                              -0.2563567696           OK (   3.55 sec)
+    17_RIRS_H2_Gamma_signed_MIX_CL.inp:DEBUG_force_sum                                           6e-07           OK
+    17_RIRS_H2_Gamma_signed_MIX_CL.inp:DEBUG_stress_sum                                   5.771656e-06           OK
+<<< /tmp/user_regtests1_before/one/TEST-2026-12-27_04-33-15/QS/regtest-kp-hfx-ri-rs (41 of 41) done in 82.89 sec
+------------------------------- Errors ---------------------------------
+
+
+------------------------------- Timings --------------------------------
+Plot: name="timings", title="Timing Distribution", ylabel="time [s]"
+PlotPoint: name="100th_percentile", plot="timings", label="100th %ile", y=24.86, yerr=0.0
+PlotPoint: name="99th_percentile", plot="timings", label="99th %ile", y=20.00, yerr=0.0
+PlotPoint: name="98th_percentile", plot="timings", label="98th %ile", y=17.96, yerr=0.0
+PlotPoint: name="95th_percentile", plot="timings", label="95th %ile", y=15.03, yerr=0.0
+PlotPoint: name="90th_percentile", plot="timings", label="90th %ile", y=12.81, yerr=0.0
+PlotPoint: name="80th_percentile", plot="timings", label="80th %ile", y=8.75, yerr=0.0
+
+------------------------------- Summary --------------------------------
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 862
+Total number of   tests 862
+
+Summary: correct: 862 / 862; 3min
+Status: OK
+
+*************************** Testing ended ******************************
+REGTESTS_DONE
